@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Secrets / env (giữ lại .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Tài liệu học tập
+resource.md
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
