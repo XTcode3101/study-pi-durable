@@ -2,6 +2,8 @@
 
 Tutorial này dẫn bạn đi từ "gọi được một model" đến "agent có tool, hook, task chạy nền và signal đánh thức task", mỗi bước một file nhỏ chạy được.
 
+> **Phạm vi:** đây chỉ là các tính năng cơ bản để bạn có thể bắt đầu xây ứng dụng với Pi durable, không phải toàn bộ ví dụ. Các phần như tích hợp MCP, plugin/package, subagent, rẽ nhánh ... chưa có ở đây, bạn có thể tìm hiểu thêm sau trong github chính thức https://github.com/earendil-works/pi/tree/main/packages/durable.
+
 Phiên bản: `@earendil-works/pi-durable` `1.7.0`, `@earendil-works/pi-ai` `1.7.0`, `@earendil-works/chord` `1.7.0`.
 
 ## Mục lục
