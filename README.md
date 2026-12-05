@@ -522,20 +522,5 @@ Các câu để thử: "Thuận là ai?" (tool), "Thuận vào công ty năm nà
 | `ERR_USE_AFTER_CLOSE` khi pipe stdin | `readline` đã đóng vì stdin hết dữ liệu. Chạy tương tác trong terminal |
 | Pipe nhiều dòng mà mất dòng | `rl.question` chỉ nhận dòng đến sau khi nó được gọi. Gõ tay thay vì pipe |
 
-## Điều chưa kiểm chứng
-
-Trung thực về mức độ kiểm chứng của tutorial này (Node `v24.20.0`, Windows 10):
-
-| Phần | Trạng thái |
-|---|---|
-| Hook (`demo-hook.ts`) | Đã chạy với model thật, model trả đúng "năm 2025" |
-| Task nhắc việc (`demo-task.ts`) | Đã chạy với model thật: model gọi `set_reminder`, nhắc in đúng sau 3 giây |
-| Task + signal (`demo-signal.ts`) | Phần task và signal đã chạy đúng khi host tự tạo task và gửi signal (tổng thời gian 2524 ms cho lần hẹn 2,5 giây). **Đường model gọi `start_meeting` và `end_meeting` chưa chạy**: lúc viết, dịch vụ model đang lỗi |
-| `demo-full-conversation.ts` | Nạp được 4 extension và thoát sạch; **chưa thấy model gọi tool trong file này** vì cùng lỗi model |
-| `demo-provider-models.ts`, `demo-base-conversation.ts`, `demo-tool.ts` | Tác giả tutorial chưa chạy lại sau lần chỉnh cuối |
-| Sống sót qua restart | **Chưa thử.** Mọi demo dùng `MemoryStorage`. Muốn thử phải dùng SQLite hoặc JSONL |
-| Nhánh signal hết hạn, signal đến trước khi ngủ, gửi trùng | **Chưa chạy**, chỉ dựa trên README |
-
-## Học tiếp
-
-Các chủ đề chưa có demo: storage bền và recovery sau restart, `requestId` và hàng đợi, theo dõi tiến độ (`watch`), abort, subagent và fork, compaction. Tất cả có trong README của `@earendil-works/pi-durable` và thư mục `test/examples` (ví dụ `12-recovery.ts`, `30-reload-and-restart.ts`, `38-signals.ts`).
+## Tài liệu tham khảo
+https://github.com/earendil-works/pi/tree/main/packages/durable
